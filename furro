@@ -1,0 +1,52 @@
+<html>
+    <style>
+        body{
+            background-color:gray;
+            background-image:url("");
+            background-size:100%;
+            background-repeat:no-repeat;
+            background-position:center;
+        }
+        div{
+            background-color:black;
+            width:80%;
+            height:80px;
+            color:white;
+        }
+        #azul{
+            background-color:blue;
+             width:50%;
+             height:80%;
+        }
+        #branco{
+            background-color:white;
+             width:50%;
+             height:80%;
+             background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuvS8jDWAlQj9znps_dY85YJn7B3Aby3XF8A&s);
+             background-size:50%;
+             background-repeat:no-repeat;
+             background-position:center;
+        }
+        #vermelho{
+            background-color:red;
+            width:50%;
+            height:80%;
+        }
+        section{
+            background-color:green;
+            width:500px;
+            height:300px;
+            display:flex;
+        }
+    </style>
+    <body>
+        <div>
+            <p>Meu primeiro site com div</p>
+        </div>
+        <section>
+        <div id="azul"></div>
+        <div id="branco"></div>
+        <div id="vermelho"></div>
+        </section>
+    </body>
+</html>
